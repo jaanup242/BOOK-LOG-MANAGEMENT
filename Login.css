@@ -1,0 +1,287 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+/* Main Layout */
+
+.login-container{
+  display:flex;
+  min-height:100vh;
+  position:relative;
+  overflow:hidden;
+}
+
+/* Stars */
+
+.login-container::before{
+  content:"✦";
+  position:absolute;
+  top:12%;
+  left:12%;
+  color:white;
+  font-size:22px;
+  opacity:0.8;
+}
+
+.login-container::after{
+  content:"✦";
+  position:absolute;
+  bottom:15%;
+  right:18%;
+  color:white;
+  font-size:20px;
+  opacity:0.8;
+}
+
+/* Left Side */
+
+.login-left{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:80px;
+  color:white;
+
+  background:
+  radial-gradient(circle at 20% 20%, rgba(168,85,247,0.25), transparent 30%),
+  radial-gradient(circle at 80% 30%, rgba(236,72,153,0.15), transparent 25%),
+  linear-gradient(
+    135deg,
+    #090421,
+    #120a3a,
+    #1e1464
+  );
+}
+
+.login-left h1{
+  font-size:72px;
+  font-weight:700;
+  margin-bottom:25px;
+
+  text-shadow:
+  0 0 15px rgba(255,255,255,0.3);
+}
+
+.login-left p{
+  font-size:22px;
+  line-height:1.8;
+  max-width:520px;
+  color:#e0e7ff;
+}
+
+/* Right Side */
+
+.login-right{
+  flex:1;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px;
+
+  background:
+  radial-gradient(circle at 80% 20%, rgba(168,85,247,0.25), transparent 30%),
+  radial-gradient(circle at 20% 80%, rgba(59,130,246,0.15), transparent 25%),
+  linear-gradient(
+    135deg,
+    #120a3a,
+    #1e1464,
+    #29187d
+  );
+}
+
+/* Glass Card */
+
+.login-box{
+  width:100%;
+  max-width:500px;
+
+  padding:45px;
+
+  border-radius:30px;
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(20px);
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  box-shadow:
+  0 0 30px rgba(139,92,246,0.3),
+  0 0 60px rgba(168,85,247,0.2);
+
+  color:white;
+}
+
+/* Heading */
+
+.login-box h2{
+  font-size:52px;
+  margin-bottom:10px;
+  color:white;
+  text-align:center;
+  font-weight:700;
+}
+
+.subtitle{
+  margin-bottom:35px;
+  color:#d8d8ff;
+  font-size:17px;
+  text-align:center;
+}
+
+/* Input Groups */
+
+.input-group{
+  margin-bottom:25px;
+}
+
+.input-group label{
+  display:block;
+  margin-bottom:10px;
+  font-weight:500;
+  color:white;
+}
+
+.input-group input{
+  width:100%;
+  padding:16px;
+
+  border:1px solid rgba(255,255,255,0.15);
+
+  border-radius:14px;
+
+  outline:none;
+
+  font-size:16px;
+
+  background:rgba(255,255,255,0.08);
+
+  color:white;
+
+  transition:0.3s;
+}
+
+.input-group input::placeholder{
+  color:#d1d5db;
+}
+
+.input-group input:focus{
+  border-color:#ec4899;
+
+  box-shadow:
+  0 0 15px rgba(236,72,153,0.35);
+}
+
+/* Password */
+
+.password-box{
+  position:relative;
+}
+
+.password-box span{
+  position:absolute;
+  right:18px;
+  top:50%;
+  transform:translateY(-50%);
+  cursor:pointer;
+  font-size:18px;
+}
+
+/* Options */
+
+.options{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+  font-size:15px;
+  color:white;
+}
+
+.options a{
+  color:#c084fc;
+  text-decoration:none;
+}
+
+/* Buttons */
+
+button{
+  width:100%;
+  padding:16px;
+  border:none;
+  border-radius:14px;
+  cursor:pointer;
+  font-size:17px;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+}
+
+/* Login Button */
+
+form button{
+  background:
+  linear-gradient(
+    135deg,
+    #ec4899,
+    #8b5cf6
+  );
+
+  color:white;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+/* Social Buttons */
+
+.social-login{
+  margin-top:28px;
+}
+
+.google-btn{
+  background:white;
+  color:#111827;
+  margin-bottom:15px;
+}
+
+.facebook-btn{
+  background:#2563eb;
+  color:white;
+}
+
+/* Register Link */
+
+.login-box p{
+  color:white;
+}
+
+.login-box a{
+  color:#c084fc;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+  .login-container{
+    flex-direction:column;
+  }
+
+  .login-left{
+    text-align:center;
+    padding:50px;
+  }
+
+  .login-left h1{
+    font-size:52px;
+  }
+
+}
